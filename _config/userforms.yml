@@ -1,0 +1,15 @@
+---
+Name: data-retention-userforms
+Only:
+  classexists: SilverStripe\UserForms\Model\Submission\SubmittedForm
+---
+Clesson\Silverstripe\DataRetention\Services\RetentionRegistry:
+  classes:
+    SilverStripe\UserForms\Model\Submission\SubmittedForm:
+      date_fields:
+        - Created
+      minimum_months: 1
+
+Clesson\Silverstripe\DataRetention\Services\RetentionRecords:
+  sources:
+    userforms: Clesson\Silverstripe\DataRetention\Services\UserFormRetention

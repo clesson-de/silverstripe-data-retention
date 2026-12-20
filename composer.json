@@ -1,0 +1,71 @@
+{
+    "name": "clesson-de/silverstripe-data-retention",
+    "description": "Delete Silverstripe CMS records automatically once their retention period has expired, with test runs and a log without personal data.",
+    "type": "silverstripe-vendormodule",
+    "keywords": [
+        "silverstripe",
+        "cms",
+        "data-retention",
+        "gdpr",
+        "privacy",
+        "cleanup",
+        "userforms"
+    ],
+    "homepage": "https://github.com/clesson-de/silverstripe-data-retention",
+    "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "Kai Feldmaier",
+            "email": "kai.feldmaier@clesson.de",
+            "homepage": "https://clesson.de"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/clesson-de/silverstripe-data-retention/issues",
+        "source": "https://github.com/clesson-de/silverstripe-data-retention"
+    },
+    "require": {
+        "php": "^8.5",
+        "silverstripe/framework": "^6.1",
+        "silverstripe/admin": "^3",
+        "silverstripe/versioned": "^3",
+        "clesson-de/silverstripe-gridfield-pro": "^2.6",
+        "clesson-de/silverstripe-hints": "^1",
+        "psr/log": "^3",
+        "symfony/console": "^7"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11",
+        "silverstripe/assets": "^3",
+        "silverstripe/cms": "^6",
+        "silverstripe/sqlite3": "^4",
+        "silverstripe/userforms": "^7.1",
+        "dnadesign/silverstripe-elemental-userforms": "^5.1",
+        "tractorcow/silverstripe-fluent": "^8"
+    },
+    "suggest": {
+        "silverstripe/userforms": "Lets editors set a retention period for the submissions of each form.",
+        "dnadesign/silverstripe-elemental-userforms": "The same setting for forms used as content blocks.",
+        "clesson-de/silverstripe-scheduler": "Runs the daily deletion and emails you when it fails.",
+        "tractorcow/silverstripe-fluent": "Deletes translated files of a record in all languages."
+    },
+    "autoload": {
+        "psr-4": {
+            "Clesson\\Silverstripe\\DataRetention\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Clesson\\Silverstripe\\DataRetention\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "silverstripe/recipe-plugin": true,
+            "silverstripe/vendor-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

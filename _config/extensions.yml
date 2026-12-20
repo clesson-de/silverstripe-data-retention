@@ -1,0 +1,17 @@
+---
+Name: data-retention-extensions
+Only:
+  classexists: SilverStripe\UserForms\Model\UserDefinedForm
+---
+SilverStripe\UserForms\Model\UserDefinedForm:
+  extensions:
+    - Clesson\Silverstripe\DataRetention\Extensions\UserFormRetentionExtension
+
+---
+Name: data-retention-extensions-elemental
+Only:
+  classexists: DNADesign\ElementalUserForms\Model\ElementForm
+---
+DNADesign\ElementalUserForms\Model\ElementForm:
+  extensions:
+    - Clesson\Silverstripe\DataRetention\Extensions\UserFormRetentionExtension

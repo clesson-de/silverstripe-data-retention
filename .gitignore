@@ -1,0 +1,14 @@
+/vendor/
+/node_modules/
+/composer.lock
+/public/
+/_resources/
+/.phpunit.cache/
+.phpunit.result.cache
+.env
+/.idea/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
